@@ -62,5 +62,5 @@ bukti milestone dilompati (`WrongOrder`), dan setoran tidak sama dengan total mi
 ## Pengembang
 
 Nama: Eka Stya Ningsih
-NIM: 6724600003
+NPM: 6724600003
 Program Studi Sistem Informasi, Universitas Pancasakti Tegal
