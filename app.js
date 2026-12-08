@@ -1,5 +1,5 @@
 // ===== Konfigurasi =====
-const CONTRACT_ADDRESS = "ISI_ALAMAT_KONTRAK_SETELAH_DEPLOY"; // ganti setelah deploy ke Sepolia
+const CONTRACT_ADDRESS = "0x9CAD1aF8ff921Dfc058b70f6be9e6828adbcD0c7"; // ganti setelah deploy ke Sepolia
 const SEPOLIA_CHAIN_ID = 11155111n;
 const GATEWAY = "https://gateway.pinata.cloud/ipfs/";
 const ABI = [
